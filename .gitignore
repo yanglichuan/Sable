@@ -1,0 +1,6 @@
+.DS_Store
+dist/
+demo-media/
+*.iconset
+.derived/
+*.dSYM
